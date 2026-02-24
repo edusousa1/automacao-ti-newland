@@ -1,0 +1,8 @@
+---
+- name: Meu Primeiro Teste Pratico
+  hosts: all
+  tasks:
+    - name: Criar pasta no disco C
+      ansible.windows.win_file:
+        path: C:\Automacao_AWX
+        state: directory
